@@ -1,3 +1,5 @@
+
+
 # Image Blur Detection
 A blur detection model trained to detect blurry images. Implemented with pytorch lightning.
 
@@ -7,7 +9,7 @@ The model is trained on a [blur dataset](https://www.kaggle.com/kwentar/blur-dat
 
 ## CNN Architecture
 
-The CNN model consists of 2x convolutional layers with pooling and dropout following 2x fully connected layers. For the first convolution layer a kernel size of 7x7 followed by a ReLU activation function, max pooling (2x2) and dropout (0.2) was chosen. In the second convolution layer a kernel of size 5x5 and again follow by ReLU, max pooling and dropout was applied. After the convolutions two fully connected layers (1024 units) are connected.
+The CNN model consists of 2x convolutional layers with pooling and dropout following 2x fully connected layers. For the first convolution layer a kernel size of 7x7 followed by a ReLU activation function, max pooling (2x2) and dropout (0.2) was chosen. In the second convolution layer a kernel of size 5x5 and again follow by ReLU, max pooling and dropout was applied. After the convolutions two fully connected layers (1024 and 2 units respectively) are connected.
 
 ## Training the model
 
